@@ -1,0 +1,81 @@
+case_number,account,region,severity,module,status,opened,closed,hours,escalated
+30120,Summit Graphics,NA,P4,Scheduling,Open,2026-11-02,,4,No
+30121,Lakeshore Print Co,NA,P3,Accounting,Open,2026-11-03,,7,No
+30122,Lakeshore Print Co,NA,P2,Scheduling,Open,2026-11-03,,6,Yes
+30123,Lakeshore Print Co,NA,P2,Shipping,Closed,2026-11-03,2026-11-07,8,Yes
+30124,NPAB,emea ,P3,Accounting,Closed,2026-11-03,2026-11-05,3,No
+30125,Baltic Labels,EMEA,P4,Scheduling,Closed,2026-11-03,2026-11-12,3,Yes
+30126,Impresos del Sur,latam,P2,Estimating,Closed,2026-11-04,2026-11-14,11,No
+30127,Ostra Tryck,EMEA,p3,Accounting,Open,2026-11-04,,6,No
+30128,Lakeshore Print Co,NA,P3,JDF Integration,Pending Customer,2026-11-05,,1,No
+30129,Sakura Labels,APAC, P3,Accounting,Open,2026-11-05,,4,No
+30130,Sakura Labels,APAC,P3,Production,Closed,2026-11-06,2026-11-09,5,No
+30131,Impresos del Sur,LATAM,P3,Production,Pending Customer,2026-11-06,,,No
+30132,Lakeshore Print Co,NA, p3,Production,Closed,2026-11-06,2026-11-10,8,Yes
+30133,Baltic Labels,EMEA,P4,Shipping,Pending Customer,2026-11-06,,4,No
+30134,Lakeshore Print Co,NA,P3,Shipping,Closed,2026-11-07,2026-11-17,3,No
+30135,Harbour Press,APAC,P1,Accounting,Closed,2026-11-07,2026-11-13,7,Yes
+30136,Granite Packaging,NA,P3,Scheduling,Closed,2026-11-07,2026-11-10,7,No
+30137,Grafica Andina,LATAM,P3,Production,Closed,2026-11-07,2026-11-16,4,No
+30138,Harbour Press,APAC,P4,JDF Integration,Closed,2026-11-08,2026-11-11,2,No
+30139,Lakeshore Print Co,na ,P3,Estimating,Pending Customer,2026-11-08,,5,No
+30140,Baltic Labels,EMEA,P3,JDF Integration,Closed,2026-11-08,2026-11-18,8,No
+30141,Rhein Druck,EMEA,P4,Accounting,Open,2026-11-09,,3,Yes
+30142,Sakura Labels,APAC,P2,Accounting,Closed,2026-11-09,2026-11-18,4,No
+30143,Baltic Labels,EMEA,P2,Production,Open,2026-11-09,,9,No
+30144,Ostra Tryck,EMEA,P3,Estimating,Closed,2026-11-10,2026-11-20,5,No
+30145,Rhein Druck,EMEA,P4,Shipping,Closed,2026-11-11,2026-11-20,4,No
+30146,Summit Graphics,NA,P2,Scheduling,Closed,2026-11-11,2026-11-18,5,Yes
+30147,NPAB,EMEA,p2,Production,Open,2026-11-12,,10,No
+30148,Grafica Andina,LATAM,P3,Shipping,Pending Customer,2026-11-12,,8,No
+30149,Rhein Druck,EMEA,P2,Accounting,Pending Customer,2026-11-14,,9,No
+30150,NPAB,EMEA,P3,Accounting,Closed,2026-11-14,2026-11-24,,No
+30151,NPAB,EMEA,P3,Shipping,Pending Customer,2026-11-14,,8,No
+30152,Baltic Labels,EMEA,P3,Estimating,Closed,2026-11-14,2026-11-21,8,No
+30153,NPAB,EMEA,P2,Accounting,Open,2026-11-15,,5,No
+30154,Ostra Tryck,EMEA,P3,JDF Integration,Closed,2026-11-17,2026-11-27,5,No
+30155,NPAB,EMEA,P3,Production,Pending Customer,2026-11-17,,7,No
+30156,Ostra Tryck,EMEA,P2,Accounting,Closed,2026-11-17,2026-11-22,7,No
+30157,Granite Packaging,NA,P3,Accounting,Closed,2026-11-18,2026-11-19,2,No
+30158,Grafica Andina,LATAM,P2,JDF Integration,Open,2026-11-18,,7,No
+30159,Lakeshore Print Co,NA,P3,Production,Closed,2026-11-18,2026-11-19,7,No
+30160,Baltic Labels,EMEA,P1,Estimating,Closed,2026-11-18,2026-11-27,15,No
+30161,Impresos del Sur,LATAM,p1,JDF Integration,Closed,2026-11-19,2026-11-28,9,Yes
+30162,Ostra Tryck,EMEA,P3,Production,Open,2026-11-19,,n/a,No
+30163,Impresos del Sur,LATAM,P3,Scheduling,Closed,2026-11-19,2026-11-29,6,No
+30164,Grafica Andina,LATAM,P4,Shipping,Open,2026-11-19,,1,No
+30165,Granite Packaging,NA,P3,Shipping,Open,2026-11-20,,8,No
+30166,Rhein Druck,emea,P1,Estimating,Closed,2026-11-20,2026-11-27,12,No
+30167,NPAB,EMEA,P1,Accounting,Open,2026-11-20,,13,No
+30168,Granite Packaging,NA,P3,JDF Integration,Open,2026-11-21,,1,No
+30169,Ostra Tryck,EMEA,P4,Accounting,Open,2026-11-21,,3,No
+30170,Baltic Labels,EMEA, p2,Production,Closed,2026-11-21,2026-11-21,6,Yes
+30171,Harbour Press,APAC,P2,Estimating,Open,2026-11-22,,4,Yes
+30172,Baltic Labels,EMEA,P2,Shipping,Closed,2026-11-22,2026-11-26,9,No
+30173,Baltic Labels,EMEA,P1,Shipping,Closed,2026-11-22,2026-11-27,13,Yes
+30174,Harbour Press,APAC,P3,Estimating,Closed,2026-11-22,2026-12-02,7,No
+30175,Baltic Labels,EMEA,P4,JDF Integration,Closed,2026-11-23,2026-11-23,4,No
+30176,Rhein Druck,EMEA,P1,Shipping,Pending Customer,2026-11-23,,16,No
+30177,Baltic Labels,EMEA,P3,JDF Integration,Closed,2026-11-25,2026-12-04,,No
+30178,Impresos del Sur,LATAM,P3,Estimating,Open,2026-11-25,,7,Yes
+30179,Grafica Andina,LATAM,P3,Scheduling,Closed,2026-11-27,2026-11-28,8,Yes
+30180,Sakura Labels,APAC,P2,Estimating,Open,2026-11-27,,12,Yes
+30181,Grafica Andina,LATAM,P3,Shipping,Closed,2026-11-28,2026-12-04,7,No
+30182,Grafica Andina,LATAM,P3,Scheduling,Closed,2026-11-28,2026-12-04,3,No
+30183,Baltic Labels,EMEA,P3,Shipping,Closed,2026-11-28,2026-12-04,7,No
+30184,Granite Packaging,Na ,P3,Shipping,Open,2026-11-28,,4,No
+30185,NPAB,EMEA,P4,Production,Closed,2026-11-29,2026-11-30,3,No
+30186,Impresos del Sur,LATAM,P4,Estimating,Closed,2026-11-29,2026-12-04,1,No
+30187,Grafica Andina,LATAM,P4,Production,Closed,2026-11-29,2026-12-04,4,No
+30188,Sakura Labels,apac,P3,Shipping,Pending Customer,2026-11-30,,8,No
+30189,Harbour Press,APAC,P3,Accounting,Closed,2026-11-30,2026-12-01,7,No
+30190,Granite Packaging,NA,P3,Accounting,Open,2026-12-01,,1,No
+30191,Harbour Press,APAC,P3,Production,Pending Customer,2026-12-01,, ,No
+30192,Grafica Andina,LATAM,P3,JDF Integration,Closed,2026-12-01,2026-12-04,4,No
+30193,Impresos del Sur,LATAM,P3,Estimating,Closed,2026-12-02,2026-12-04,6,No
+30194,Ostra Tryck,EMEA,P3,Production,Pending Customer,2026-12-02,,4,No
+30195,Impresos del Sur,LATAM,P2,Production,Closed,2026-12-02,2026-12-04,12,Yes
+30196,NPAB,EMEA,P4,Scheduling,Closed,2026-12-03,2026-12-03,2,No
+30197,NPAB,EMEA,P2,JDF Integration,Closed,2026-12-03,2026-12-04,11,No
+30198,Sakura Labels,APAC,P4,Accounting,Pending Customer,2026-12-03,,1,No
+30199,Grafica Andina,LATAM,P3,Production,Closed,2026-12-04,2026-12-04,4,No

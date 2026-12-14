@@ -1,0 +1,9 @@
+# Never upload case exports, except the fake sample
+*.csv
+!sample_cases.csv
+
+# Generated reports
+weekly_report_*.txt
+
+# Python cache files
+__pycache__/
